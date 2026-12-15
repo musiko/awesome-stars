@@ -80,6 +80,7 @@
 - [selflash/Face-morphing-with-openFrameworks](https://github.com/selflash/Face-morphing-with-openFrameworks) - 
 - [robandrose/ofxIntersection](https://github.com/robandrose/ofxIntersection) - Helper or Intersections between lines and planes
 - [mfargo/ofxFilterLibrary](https://github.com/mfargo/ofxFilterLibrary) - An openFrameworks addon with a bunch of shader-based filters
+- [armadillu/ofxProgressiveTextureLoad](https://github.com/armadillu/ofxProgressiveTextureLoad) - OpenFrameworks addon to load textures progressively, across several frames,  without blocking the app - with our without mipmaps
 - [secondstory/ofxWMFVideoPlayer](https://github.com/secondstory/ofxWMFVideoPlayer) - Video player for openFrameworks using Windows Media Foundation API and hardware acceleration capabilities
 - [openFrameworks-arm/RaspberryPiGuideCAN](https://github.com/openFrameworks-arm/RaspberryPiGuideCAN) - Example projects for a guide on the Raspberry Pi written for Creativeapplications.net
 - [openFrameworks-arm/CMU-RPi-Workshop](https://github.com/openFrameworks-arm/CMU-RPi-Workshop) - Project files for the Creative Coding on the RaspberryPi workshop held at CMU
@@ -227,7 +228,6 @@
 - [kentaroid/ofx3DFont](https://github.com/kentaroid/ofx3DFont) - 3D Typography. Depend on ofxTrueTypeFontUL2.
 - [tgfrerer/ofxNcurses](https://github.com/tgfrerer/ofxNcurses) - Beautiful text based apps for openFrameworks. With asynchronous text input, and form fields. Because, sometimes, text will do.
 - [arturoc/ofxFBX](https://github.com/arturoc/ofxFBX) - openFrameworks fbx importer using autodesk FBX sdk 2013
-- [armadillu/ofxProgressiveTextureLoad](https://github.com/armadillu/ofxProgressiveTextureLoad) - OpenFrameworks addon to load textures progressively, across several frames,  without blocking the app - with our without mipmaps
 - [Bryce-Summers/ofxButterfly](https://github.com/Bryce-Summers/ofxButterfly) - Butterfly Subdivision wrapper library for Open Frameworks.
 - [kylemcdonald/SharingFaces](https://github.com/kylemcdonald/SharingFaces) - 
 - [satoruhiga/ofxPolyline2Mesh](https://github.com/satoruhiga/ofxPolyline2Mesh) - ofPolyline to ofMesh
@@ -434,6 +434,7 @@
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) - Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Use Codex from Claude Code to review code or delegate tasks.
 - [OpenMaxIO/openmaxio-object-browser](https://github.com/OpenMaxIO/openmaxio-object-browser) - Forked UI for MinIO Object Storage
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) - An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors
 - [google/zx](https://github.com/google/zx) - A tool for writing better scripts
@@ -558,7 +559,7 @@
 
 ## Kotlin 
 
-- [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passkeys, works offline, and runs a Watchtower that finds leaked and reused passwords a
+- [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.
 
 ## Lua 
 
@@ -707,6 +708,7 @@
 
 ## Python 
 
+- [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
 - [beejmaxx/awesome-rex](https://github.com/beejmaxx/awesome-rex) - A curated list of tools, plugins and integrations for the Rex terminal workspace
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) - 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks
@@ -740,7 +742,6 @@
 - [github/spec-kit](https://github.com/github/spec-kit) - 💫 Toolkit to help you get started with SDD or any other process!
 - [Maciek-roboblog/Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) - Real-time Claude Code usage monitor with predictions and warnings
 - [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython) - What the f*ck Python? 😱
-- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) - Wan: Open and Advanced Large-Scale Video Generative Models
 - [titipata/pubmed_parser](https://github.com/titipata/pubmed_parser) - :clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset
 - [facebookresearch/blt](https://github.com/facebookresearch/blt) - Code for BLT research paper
@@ -853,6 +854,7 @@
 
 ## Rust 
 
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc) - Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.
 - [run-llama/liteparse](https://github.com/run-llama/liteparse) - A fast, helpful, and open-source document parser
